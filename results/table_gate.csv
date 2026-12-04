@@ -1,0 +1,2 @@
+Benign test flows rejected (%),Malicious test flows rejected (%),FS-FGSM records rejected (%),FS-PGD records rejected (%),TTL options
+0.030 ± 0.000,3.16 ± 0.00,100.0 ± 0.0,100.0 ± 0.0,"1, 31, 62, 63, 64, 254"

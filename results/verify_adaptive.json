@@ -1,0 +1,22 @@
+{
+ "Baseline MLP budget x1": 0.3975,
+ "Baseline MLP budget x4": 0.385,
+ "TRACE (proposed) budget x1": 0.981,
+ "TRACE (proposed) budget x4": 0.979,
+ "baseline_detected_by_ttl": {
+  "1": 0.424,
+  "31": 0.9865,
+  "62": 0.964,
+  "63": 0.7055,
+  "64": 0.7055,
+  "254": 0.99
+ },
+ "ttl_available_share": {
+  "1": 0.652,
+  "31": 0.0,
+  "62": 0.9935,
+  "63": 0.649,
+  "64": 0.649,
+  "254": 0.9995
+ }
+}

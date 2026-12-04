@@ -1,0 +1,7 @@
+System,Training time (s),"Latency, single flow (ms)","Throughput, batch (flows/s)"
+Baseline MLP,25 ± 1,0.03 ± 0.02,133817 ± 6459
+PGD-AT,160 ± 1,0.03 ± 0.01,141251 ± 17669
+Feature squeezing,25 ± 1,0.07 ± 0.03,65101 ± 5832
+Feature removal (all controllable),15 ± 0,0.02 ± 0.00,189954 ± 13742
+GBT,24 ± 0,2.30 ± 0.29,38370 ± 3760
+TRACE (proposed),343 ± 1,2.50 ± 0.12,27960 ± 5365
